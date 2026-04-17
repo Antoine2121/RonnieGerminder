@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ronnie Germinder — Class of 2027 | SS / 3B / RHP</title>
+<meta name="description" content="Ronnie Germinder — Class of 2027 shortstop, third baseman, and right-handed pitcher. Two-year varsity starter. 95 MPH exit velo. PG Grade 8." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #fafaf7;
+    --bg-deep: #f1eee5;
+    --bg-warm: #ffffff;
+    --ink: #1a1f2e;
+    --ink-soft: #3d4558;
+    --ink-muted: #6b7180;
+    --leather: #c24e25;
+    --leather-deep: #9d3915;
+    --accent: #1e3a5f;
+    --cream: #ffffff;
+    --muted: #8b8e97;
+    --line: #e5dfd0;
+    --line-soft: #ecebe4;
+    --display: 'Anton', 'Bebas Neue', Impact, sans-serif;
+    --sans: 'Inter', system-ui, sans-serif;
+    --serif: 'DM Serif Display', Georgia, serif;
+    --mono: 'JetBrains Mono', monospace;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-weight: 400;
+    line-height: 1.6;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    background-image:
+      radial-gradient(circle at 20% 10%, rgba(194, 78, 37, 0.03) 0%, transparent 40%),
+      radial-gradient(circle at 80% 90%, rgba(30, 58, 95, 0.03) 0%, transparent 40%);
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 100;
+    opacity: 0.3;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.04 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    mix-blend-mode: multiply;
+  }
+
+  /* NAV */
+  .nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 50;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 2.5rem;
+    background: rgba(250, 250, 247, 0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line-soft);
+  }
+  .nav-logo {
+    font-family: var(--display);
+    font-size: 1.25rem;
+    letter-spacing: 0.15em;
+    color: var(--ink);
+  }
+  .nav-logo span { color: var(--leather); }
+  .nav-links {
+    display: flex; gap: 2rem;
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+  .nav-links a {
+    color: var(--ink-soft);
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+  .nav-links a:hover { color: var(--leather); }
+  @media (max-width: 720px) {
+    .nav { padding: 1rem 1.25rem; }
+    .nav-links { display: none; }
+  }
+
+  /* HERO */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    background: var(--bg-warm);
+    color: var(--ink);
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .hero-left {
+    position: relative;
+    padding: 7rem 3rem 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    z-index: 2;
+  }
+
+  .hero-eyebrow {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--leather);
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  .hero-eyebrow::before {
+    content: '';
+    width: 40px;
+    height: 1px;
+    background: var(--leather);
+  }
+
+  .hero-name {
+    font-family: var(--display);
+    font-size: clamp(4rem, 11vw, 10rem);
+    line-height: 0.85;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin-bottom: 1.5rem;
+  }
+  .hero-name .last {
+    display: block;
+    color: var(--leather);
+    font-style: italic;
+    font-family: var(--serif);
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: -0.03em;
+    font-size: 0.72em;
+    margin-left: 0.15em;
+    line-height: 1;
+  }
+
+  .hero-positions {
+    display: flex;
+    gap: 0;
+    margin-bottom: 2rem;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding: 1rem 0;
+  }
+  .hero-positions .pos {
+    font-family: var(--display);
+    font-size: 1.5rem;
+    letter-spacing: 0.1em;
+    padding: 0 1.25rem;
+    border-right: 1px solid var(--line);
+    color: var(--ink);
+  }
+  .hero-positions .pos:first-child { padding-left: 0; }
+  .hero-positions .pos:last-child { border-right: none; }
+  .hero-positions .pos.class {
+    margin-left: auto;
+    color: var(--leather);
+    padding-right: 0;
+  }
+
+  .hero-bio {
+    font-family: var(--serif);
+    font-size: 1.15rem;
+    line-height: 1.5;
+    max-width: 38ch;
+    color: var(--ink-soft);
+    margin-bottom: 2.5rem;
+  }
+
+  .hero-ctas {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem 1.75rem;
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 1px solid currentColor;
+    transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    cursor: pointer;
+    background: transparent;
+  }
+  .btn-primary {
+    background: var(--leather);
+    color: var(--cream);
+    border-color: var(--leather);
+  }
+  .btn-primary:hover {
+    background: var(--leather-deep);
+    border-color: var(--leather-deep);
+    transform: translate(-2px, -2px);
+    box-shadow: 4px 4px 0 var(--ink);
+  }
+  .btn-ghost {
+    color: var(--ink);
+  }
+  .btn-ghost:hover {
+    background: var(--ink);
+    color: var(--cream);
+    transform: translate(-2px, -2px);
+    box-shadow: 4px 4px 0 var(--leather);
+  }
+  .btn svg { width: 14px; height: 14px; }
+
+  .hero-right {
+    position: relative;
+    overflow: hidden;
+    background: var(--bg-deep);
+  }
+  .hero-image {
+    position: absolute;
+    inset: 0;
+    background: url('https://static.wixstatic.com/media/b797a1_fa977394944f49ddbda26bbedada753e~mv2.jpg/v1/fill/w_1400,h_1600,al_c,q_90,enc_auto/b797a1_fa977394944f49ddbda26bbedada753e~mv2.jpg') center/cover;
+    filter: contrast(1.02) saturate(1);
+  }
+  .hero-image::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(270deg, transparent 70%, var(--bg-warm) 100%),
+                linear-gradient(180deg, transparent 80%, rgba(255, 255, 255, 0.3) 100%);
+  }
+
+  .hero-number {
+    position: absolute;
+    bottom: 2rem;
+    right: 2rem;
+    font-family: var(--display);
+    font-size: clamp(8rem, 20vw, 20rem);
+    color: rgba(26, 31, 46, 0.08);
+    line-height: 0.8;
+    z-index: 3;
+    pointer-events: none;
+    letter-spacing: -0.05em;
+  }
+
+  .hero-corner {
+    position: absolute;
+    top: 7rem;
+    right: 3rem;
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    text-align: right;
+    z-index: 3;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(6px);
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--line);
+  }
+  .hero-corner .label { color: var(--leather); margin-bottom: 0.25rem; }
+  .hero-corner a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--leather); }
+
+  @media (max-width: 900px) {
+    .hero { grid-template-columns: 1fr; min-height: auto; }
+    .hero-left { padding: 6rem 1.5rem 3rem; order: 2; }
+    .hero-right { order: 1; height: 75vh; min-height: 500px; }
+    .hero-corner { top: 5rem; right: 1.5rem; }
+    .hero-positions { flex-wrap: wrap; }
+    .hero-positions .pos.class { margin-left: 0; }
+  }
+
+  /* TICKER */
+  .ticker {
+    background: var(--leather);
+    color: var(--cream);
+    overflow: hidden;
+    white-space: nowrap;
+    border-top: 1px solid var(--leather-deep);
+    border-bottom: 1px solid var(--leather-deep);
+    padding: 1rem 0;
+  }
+  .ticker-track {
+    display: inline-block;
+    animation: scroll 30s linear infinite;
+    font-family: var(--display);
+    font-size: 1.25rem;
+    letter-spacing: 0.15em;
+  }
+  .ticker-track span { margin: 0 2rem; }
+  .ticker-track .dot {
+    color: var(--ink);
+    margin: 0 0.5rem;
+  }
+  @keyframes scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  /* SECTION */
+  .section {
+    padding: 7rem 3rem;
+    max-width: 1400px;
+    margin: 0 auto;
+    position: relative;
+  }
+  @media (max-width: 720px) { .section { padding: 4rem 1.5rem; } }
+
+  .section-label {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--leather);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  .section-label::before {
+    content: '';
+    width: 50px;
+    height: 1px;
+    background: var(--leather);
+  }
+
+  .section-title {
+    font-family: var(--display);
+    font-size: clamp(3rem, 7vw, 6rem);
+    line-height: 0.9;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+    margin-bottom: 3rem;
+    color: var(--ink);
+  }
+  .section-title em {
+    font-family: var(--serif);
+    font-style: italic;
+    color: var(--leather);
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: -0.02em;
+  }
+
+  /* STATS */
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    border-top: 2px solid var(--ink);
+    border-bottom: 2px solid var(--ink);
+    background: var(--bg-warm);
+  }
+  .stat {
+    padding: 3rem 2rem;
+    border-right: 1px solid var(--line);
+    position: relative;
+    background: var(--bg-warm);
+    transition: background 0.4s;
+  }
+  .stat:last-child { border-right: none; }
+  .stat:hover { background: var(--bg-deep); }
+
+  .stat-label {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin-bottom: 1rem;
+  }
+  .stat-value {
+    font-family: var(--display);
+    font-size: clamp(3.5rem, 7vw, 5.5rem);
+    line-height: 0.9;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    margin-bottom: 1rem;
+  }
+  .stat-value .unit {
+    color: var(--leather);
+    font-size: 0.5em;
+    margin-left: 0.25rem;
+  }
+  .stat-desc {
+    font-family: var(--serif);
+    font-size: 0.95rem;
+    line-height: 1.4;
+    color: var(--ink-soft);
+    font-style: italic;
+  }
+  .stat-index {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    color: var(--ink-muted);
+    letter-spacing: 0.1em;
+  }
+  @media (max-width: 720px) {
+    .stats-grid { grid-template-columns: 1fr; }
+    .stat { border-right: none; border-bottom: 1px solid var(--line); padding: 2rem 1.5rem; }
+    .stat:last-child { border-bottom: none; }
+  }
+
+  /* MEASURABLES - light version */
+  .measurables {
+    background: var(--bg-deep);
+    color: var(--ink);
+    padding: 4rem 3rem;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .measurables-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    align-items: end;
+  }
+  .measurable {
+    border-left: 2px solid var(--leather);
+    padding-left: 1.5rem;
+  }
+  .measurable .m-label {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin-bottom: 0.75rem;
+  }
+  .measurable .m-value {
+    font-family: var(--display);
+    font-size: clamp(2rem, 4vw, 3rem);
+    letter-spacing: 0.02em;
+    color: var(--ink);
+  }
+  @media (max-width: 720px) {
+    .measurables { padding: 3rem 1.5rem; }
+    .measurables-inner { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+  }
+
+  /* REEL */
+  .reel {
+    background: var(--bg-warm);
+    padding: 7rem 3rem;
+    position: relative;
+  }
+  .reel-inner { max-width: 1400px; margin: 0 auto; }
+  .reel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  .reel-meta {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    text-align: right;
+  }
+  .reel-meta span { color: var(--leather); }
+
+  .video-frame {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    background: var(--ink);
+    overflow: hidden;
+    box-shadow:
+      20px 20px 0 var(--leather),
+      40px 40px 0 var(--ink);
+  }
+  .video-frame video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  @media (max-width: 720px) {
+    .reel { padding: 4rem 1.5rem; }
+    .video-frame { box-shadow: 8px 8px 0 var(--leather), 16px 16px 0 var(--ink); }
+  }
+
+  /* GALLERY */
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-auto-rows: 120px;
+    gap: 1rem;
+  }
+  .gallery-item {
+    overflow: hidden;
+    position: relative;
+    background: var(--bg-deep);
+    cursor: pointer;
+    border: 1px solid var(--line);
+  }
+  .gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1), filter 0.4s;
+    filter: saturate(0.95) contrast(1.02);
+  }
+  .gallery-item:hover img {
+    transform: scale(1.06);
+    filter: saturate(1.1) contrast(1.08);
+  }
+  .gallery-item::after {
+    content: attr(data-caption);
+    position: absolute;
+    bottom: 0; left: 0;
+    padding: 0.75rem 1rem;
+    background: linear-gradient(180deg, transparent, rgba(26, 31, 46, 0.85));
+    color: var(--cream);
+    font-family: var(--mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    width: 100%;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.3s;
+  }
+  .gallery-item:hover::after { opacity: 1; transform: translateY(0); }
+
+  .g-1 { grid-column: span 7; grid-row: span 4; }
+  .g-2 { grid-column: span 5; grid-row: span 2; }
+  .g-3 { grid-column: span 5; grid-row: span 2; }
+  .g-4 { grid-column: span 4; grid-row: span 3; }
+  .g-5 { grid-column: span 4; grid-row: span 3; }
+  .g-6 { grid-column: span 4; grid-row: span 3; }
+
+  @media (max-width: 900px) {
+    .gallery { grid-template-columns: repeat(6, 1fr); grid-auto-rows: 100px; }
+    .g-1 { grid-column: span 6; grid-row: span 3; }
+    .g-2, .g-3 { grid-column: span 3; grid-row: span 2; }
+    .g-4, .g-5, .g-6 { grid-column: span 2; grid-row: span 2; }
+  }
+
+  /* GRIND - light version with subtle difference */
+  .grind {
+    background: var(--bg-deep);
+    color: var(--ink);
+    padding: 7rem 3rem;
+    position: relative;
+    overflow: hidden;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .grind::before {
+    content: 'GRIND';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: var(--display);
+    font-size: clamp(20rem, 45vw, 55rem);
+    color: rgba(26, 31, 46, 0.04);
+    letter-spacing: -0.03em;
+    line-height: 0.8;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+  .grind-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+  }
+
+  .grind-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+    margin-top: 4rem;
+  }
+  .grind-card {
+    border-top: 2px solid var(--leather);
+    padding-top: 2rem;
+    position: relative;
+  }
+  .grind-card .number {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    color: var(--leather);
+    letter-spacing: 0.2em;
+    margin-bottom: 1rem;
+  }
+  .grind-card h3 {
+    font-family: var(--display);
+    font-size: 1.75rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    color: var(--ink);
+  }
+  .grind-card p {
+    font-family: var(--serif);
+    font-size: 1.05rem;
+    line-height: 1.5;
+    color: var(--ink-soft);
+  }
+  @media (max-width: 720px) {
+    .grind { padding: 4rem 1.5rem; }
+    .grind-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+  }
+
+  /* CTA */
+  .cta {
+    padding: 7rem 3rem;
+    text-align: center;
+    background: var(--bg-warm);
+    position: relative;
+  }
+  .cta-inner { max-width: 900px; margin: 0 auto; }
+  .cta-title {
+    font-family: var(--display);
+    font-size: clamp(3rem, 8vw, 7rem);
+    line-height: 0.9;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    color: var(--ink);
+  }
+  .cta-title em {
+    font-family: var(--serif);
+    font-style: italic;
+    color: var(--leather);
+    font-weight: 400;
+    text-transform: none;
+  }
+  .cta-sub {
+    font-family: var(--serif);
+    font-size: 1.25rem;
+    color: var(--ink-soft);
+    margin-bottom: 3rem;
+    max-width: 55ch;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .cta-btn {
+    background: var(--ink);
+    color: var(--cream);
+    border-color: var(--ink);
+  }
+  .cta-btn:hover {
+    background: var(--leather);
+    border-color: var(--leather);
+    transform: translate(-3px, -3px);
+    box-shadow: 5px 5px 0 var(--ink);
+  }
+  @media (max-width: 720px) { .cta { padding: 4rem 1.5rem; } }
+
+  /* FOOTER - light version */
+  footer {
+    background: var(--bg-deep);
+    color: var(--ink);
+    padding: 3rem;
+    border-top: 4px solid var(--leather);
+  }
+  .footer-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+  .footer-logo {
+    font-family: var(--display);
+    font-size: 1.5rem;
+    letter-spacing: 0.1em;
+    color: var(--ink);
+  }
+  .footer-logo span { color: var(--leather); }
+  .footer-meta {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+  }
+  .footer-social a {
+    color: var(--ink);
+    text-decoration: none;
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--leather);
+    padding-bottom: 2px;
+    transition: color 0.3s;
+  }
+  .footer-social a:hover { color: var(--leather); }
+  .footer-legal {
+    max-width: 1400px;
+    margin: 2rem auto 0;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line);
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    color: var(--ink-muted);
+    text-transform: uppercase;
+  }
+  @media (max-width: 720px) {
+    footer { padding: 2rem 1.5rem; }
+    .footer-inner { flex-direction: column; text-align: center; }
+  }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .reveal { opacity: 0; animation: fadeUp 1s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+  .reveal.d1 { animation-delay: 0.1s; }
+  .reveal.d2 { animation-delay: 0.25s; }
+  .reveal.d3 { animation-delay: 0.4s; }
+  .reveal.d4 { animation-delay: 0.55s; }
+  .reveal.d5 { animation-delay: 0.7s; }
+
+  .scroll-reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .scroll-reveal.in { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-logo">RG <span>·</span> 27</div>
+  <div class="nav-links">
+    <a href="#stats">Stats</a>
+    <a href="#reel">Reel</a>
+    <a href="#grind">Grind</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-left">
+    <div>
+      <div class="hero-eyebrow reveal d1">Class of 2027 · Player Profile</div>
+      <h1 class="hero-name reveal d2">
+        Ronnie<span class="last">Germinder</span>
+      </h1>
+      <div class="hero-positions reveal d3">
+        <span class="pos">SS</span>
+        <span class="pos">3B</span>
+        <span class="pos">2B</span>
+        <span class="pos">RHP</span>
+        <span class="pos class">'27</span>
+      </div>
+      <p class="hero-bio reveal d4">
+        Two-year varsity starter and multi-position contributor. High baseball IQ, coachable work ethic, and the versatility to win a dugout spot anywhere on the diamond.
+      </p>
+    </div>
+    <div class="hero-ctas reveal d5">
+      <a href="#reel" class="btn btn-primary">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        Watch Highlights
+      </a>
+      <a href="#contact" class="btn btn-ghost">
+        Contact
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-image"></div>
+    <div class="hero-corner">
+      <div class="label">X Profile</div>
+      <a href="https://x.com/RonGerminder" target="_blank" rel="noopener">@RonGerminder</a>
+    </div>
+    <div class="hero-number">27</div>
+  </div>
+</section>
+
+<div class="ticker">
+  <div class="ticker-track">
+    <span>95 MPH EXIT VELO</span><span class="dot">◆</span>
+    <span>PG GRADE 8</span><span class="dot">◆</span>
+    <span>7.3 SEC · 60 YD</span><span class="dot">◆</span>
+    <span>VARSITY STARTER</span><span class="dot">◆</span>
+    <span>3.5 GPA</span><span class="dot">◆</span>
+    <span>CLASS OF 2027</span><span class="dot">◆</span>
+    <span>95 MPH EXIT VELO</span><span class="dot">◆</span>
+    <span>PG GRADE 8</span><span class="dot">◆</span>
+    <span>7.3 SEC · 60 YD</span><span class="dot">◆</span>
+    <span>VARSITY STARTER</span><span class="dot">◆</span>
+    <span>3.5 GPA</span><span class="dot">◆</span>
+    <span>CLASS OF 2027</span><span class="dot">◆</span>
+  </div>
+</div>
+
+<section class="section" id="stats">
+  <div class="scroll-reveal">
+    <div class="section-label">01 · Stats Snapshot</div>
+    <h2 class="section-title">The <em>numbers</em><br>on the board.</h2>
+  </div>
+
+  <div class="stats-grid scroll-reveal">
+    <div class="stat">
+      <div class="stat-index">01</div>
+      <div class="stat-label">Exit Velocity</div>
+      <div class="stat-value">95<span class="unit">MPH</span></div>
+      <div class="stat-desc">Recorded at both Perfect Game and Prep Baseball Report events.</div>
+    </div>
+    <div class="stat">
+      <div class="stat-index">02</div>
+      <div class="stat-label">60-Yard Dash</div>
+      <div class="stat-value">7.3<span class="unit">SEC</span></div>
+      <div class="stat-desc">Sub-7 timing logged at club baseball tryouts.</div>
+    </div>
+    <div class="stat">
+      <div class="stat-index">03</div>
+      <div class="stat-label">PG Grade</div>
+      <div class="stat-value">8<span class="unit">/10</span></div>
+      <div class="stat-desc">Most recent grade from a Perfect Game showcase event.</div>
+    </div>
+  </div>
+</section>
+
+<section class="measurables">
+  <div class="measurables-inner">
+    <div class="measurable scroll-reveal">
+      <div class="m-label">GPA</div>
+      <div class="m-value">3.5</div>
+    </div>
+    <div class="measurable scroll-reveal">
+      <div class="m-label">Height</div>
+      <div class="m-value">5' 11"</div>
+    </div>
+    <div class="measurable scroll-reveal">
+      <div class="m-label">Weight</div>
+      <div class="m-value">170 lbs</div>
+    </div>
+    <div class="measurable scroll-reveal">
+      <div class="m-label">Bats / Throws</div>
+      <div class="m-value">R / R</div>
+    </div>
+  </div>
+</section>
+
+<section class="reel" id="reel">
+  <div class="reel-inner">
+    <div class="reel-header scroll-reveal">
+      <div>
+        <div class="section-label">02 · Film</div>
+        <h2 class="section-title">Highlight <em>reel.</em></h2>
+      </div>
+      <div class="reel-meta">
+        <div>Runtime · <span>Full Cut</span></div>
+        <div>Updated · <span>2026 Season</span></div>
+      </div>
+    </div>
+
+    <div class="video-frame scroll-reveal">
+      <video
+        controls
+        preload="metadata"
+        playsinline
+        poster="https://static.wixstatic.com/media/b797a1_5c1232f74a324908aa9702e9a6e82db3f000.jpg/v1/fill/w_1920,h_1080,al_c,q_90,enc_auto/b797a1_5c1232f74a324908aa9702e9a6e82db3f000.jpg">
+        <source src="https://video.wixstatic.com/video/b797a1_5c1232f74a324908aa9702e9a6e82db3/1080p/mp4/file.mp4" type="video/mp4" />
+        <source src="https://video.wixstatic.com/video/b797a1_5c1232f74a324908aa9702e9a6e82db3/720p/mp4/file.mp4" type="video/mp4" />
+      </video>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="scroll-reveal">
+    <div class="section-label">03 · Field Work</div>
+    <h2 class="section-title">In the <em>dirt.</em></h2>
+  </div>
+
+  <div class="gallery scroll-reveal">
+    <div class="g-1 gallery-item" data-caption="On the mound">
+      <img src="https://static.wixstatic.com/media/b797a1_3f56fb63b18b473886e8801afb78f5bb~mv2.jpeg/v1/fill/w_1400,h_900,al_c,q_85,enc_auto/b797a1_3f56fb63b18b473886e8801afb78f5bb~mv2.jpeg" alt="Ronnie Germinder pitching" loading="lazy" />
+    </div>
+    <div class="g-2 gallery-item" data-caption="At bat · Sophomore year">
+      <img src="https://static.wixstatic.com/media/b797a1_09ff005187064e079f42f3b3a50717a3~mv2.jpeg/v1/fill/w_1006,h_600,al_c,q_85,enc_auto/b797a1_09ff005187064e079f42f3b3a50717a3~mv2.jpeg" alt="Ronnie at bat sophomore year" loading="lazy" />
+    </div>
+    <div class="g-3 gallery-item" data-caption="Ready for the stop">
+      <img src="https://static.wixstatic.com/media/b797a1_21ee11ae6a7b4a479daa259d8aca6b4a~mv2.jpeg/v1/fill/w_900,h_600,al_c,q_85,enc_auto/b797a1_21ee11ae6a7b4a479daa259d8aca6b4a~mv2.jpeg" alt="Ronnie Germinder ready for the stop" loading="lazy" />
+    </div>
+    <div class="g-4 gallery-item" data-caption="Out at second">
+      <img src="https://static.wixstatic.com/media/b797a1_79800ef529bb461fa2065d4097de88a3~mv2.jpeg/v1/fill/w_600,h_700,al_c,q_85,enc_auto/b797a1_79800ef529bb461fa2065d4097de88a3~mv2.jpeg" alt="Out at second base" loading="lazy" />
+    </div>
+    <div class="g-5 gallery-item" data-caption="Bat speed">
+      <img src="https://static.wixstatic.com/media/b797a1_4c87be4315dc4db88defd8224361aa3f~mv2.jpg/v1/fill/w_600,h_700,al_c,q_85,enc_auto/b797a1_4c87be4315dc4db88defd8224361aa3f~mv2.jpg" alt="Ronnie swinging the bat" loading="lazy" />
+    </div>
+    <div class="g-6 gallery-item" data-caption="Walk-off win">
+      <img src="https://static.wixstatic.com/media/b797a1_cd729f86422141048bad6dfef274cb49~mv2.jpeg/v1/fill/w_600,h_700,al_c,q_85,enc_auto/b797a1_cd729f86422141048bad6dfef274cb49~mv2.jpeg" alt="After striking out the last batter for the win" loading="lazy" />
+    </div>
+  </div>
+</section>
+
+<section class="grind" id="grind">
+  <div class="grind-inner">
+    <div class="scroll-reveal">
+      <div class="section-label">04 · Process</div>
+      <h2 class="section-title">The <em>grind.</em></h2>
+    </div>
+
+    <div class="grind-grid">
+      <div class="grind-card scroll-reveal">
+        <div class="number">/ 01</div>
+        <h3>Strength &amp; Conditioning</h3>
+        <p>Rigorous daily routines focused on explosive power, first-step quickness, and the core stability it takes to play hard for nine innings.</p>
+      </div>
+      <div class="grind-card scroll-reveal">
+        <div class="number">/ 02</div>
+        <h3>Technical Drills</h3>
+        <p>Dedicated hours on infield reps, swing mechanics, and video review. Small refinements repeated until they become default behavior.</p>
+      </div>
+      <div class="grind-card scroll-reveal">
+        <div class="number">/ 03</div>
+        <h3>Mental Toughness</h3>
+        <p>Game strategy, discipline, and the resilience to stay locked in when the count goes full with runners on and the game on the line.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="cta-inner scroll-reveal">
+    <h2 class="cta-title">Let's <em>talk.</em></h2>
+    <p class="cta-sub">Coaches, scouts, and recruiters — reach out directly via X for film requests, workout availability, and upcoming showcase schedules.</p>
+    <a href="https://x.com/RonGerminder" target="_blank" rel="noopener" class="btn cta-btn">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      @RonGerminder
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">RONNIE <span>GERMINDER</span></div>
+    <div class="footer-meta">Class of 2027 · SS / 3B / 2B / RHP</div>
+    <div class="footer-social">
+      <a href="https://x.com/RonGerminder" target="_blank" rel="noopener">X / @RonGerminder</a>
+    </div>
+  </div>
+  <div class="footer-legal">
+    © 2026 Ronnie Germinder · All rights reserved
+  </div>
+</footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('in'), i * 80);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+
+  document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
